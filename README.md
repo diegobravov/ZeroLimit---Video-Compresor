@@ -28,8 +28,8 @@ Todo diseñado con una estética Súper Senior (Glassmorfismo, Bento Grid y Tipo
 Primero clona este repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/Eghost1/zero-limit-compressor.git
-cd zero-limit-compressor
+git clone https://github.com/egox12/ZeroLimit---Video-Compresor.git
+cd ZeroLimit---Video-Compresor
 ```
 
 *(Nota: Asegúrate de estar dentro de la carpeta `django_compressor` donde vive el archivo `manage.py`)*
